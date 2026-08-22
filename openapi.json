@@ -1,0 +1,41 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Storage Quota Watch Autopilot yseule",
+    "version": "1.0.0",
+    "description": "CONTROLLED_LAUNCH_CANDIDATE: true"
+  },
+  "servers": [
+    {
+      "url": "https://hq.amberoneai.com"
+    }
+  ],
+  "paths": {
+    "/api/v1/factory/products/factory_cl_storage_quota_watch_yseule_16": {
+      "get": {
+        "summary": "Storage Quota Watch Autopilot yseule",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ok"
+          },
+          "401": {
+            "description": "unauthorized"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}
